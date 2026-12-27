@@ -18,10 +18,10 @@ Engineering student at **Centrale Méditerranée**, interested in data science, 
 ### Selected projects
 
 - **[Mall Customer Segmentation](https://github.com/MohamedKhalidKACIMI/mall-customer-segmentation)** — Exploratory analysis of 200 customer records and K-means comparisons for K=2 to K=10 using annual income and spending score. Includes visual cluster-assignment regions. The final K is still under evaluation. Built with Python, pandas, scikit-learn, and Matplotlib.
-- **Guinea Fowl Farm Optimization** — A multi-period farm optimization model built with Python, PuLP, and mixed-integer linear programming.
-- **Mood-to-Music** — A Python project exploring sentiment analysis and mood-based music recommendations with TextBlob.
-- **N-Queens Solver** — A Python implementation of the N-Queens problem using recursive backtracking.
-- **Sudoku** — An interactive Sudoku game and generator implemented with recursive backtracking.
+- **[Guinea Fowl Farm Optimization](https://github.com/MohamedKhalidKACIMI/guinea-fowl-farm-optimization)** — A multi-period farm optimization model built with Python, PuLP, and mixed-integer linear programming.
+- **[Mood-to-Music](https://github.com/MohamedKhalidKACIMI/Mood-to-Music)** — A Python project exploring sentiment analysis and mood-based music recommendations with TextBlob.
+- **[N-Queens Solver](https://github.com/MohamedKhalidKACIMI/N-Queens-Solver)** — A Python implementation of the N-Queens problem using recursive backtracking.
+- **[Sudoku](https://github.com/MohamedKhalidKACIMI/SUDOKU)** — An interactive Sudoku game and generator implemented with recursive backtracking.
 
 ### Current focus
 
@@ -46,10 +46,10 @@ Engineering student at **Centrale Méditerranée**, interested in data science, 
 ### Projets sélectionnés
 
 - **[Segmentation de la clientèle d’un centre commercial](https://github.com/MohamedKhalidKACIMI/mall-customer-segmentation)** — Analyse exploratoire de 200 clients et comparaison de modèles K-means pour K=2 à K=10, à partir du revenu annuel et du score de dépense. Le projet comprend une visualisation des zones d’affectation aux groupes. Le choix final de K reste à évaluer. Réalisé avec Python, pandas, scikit-learn et Matplotlib.
-- **Optimisation d’un élevage de pintades** — Modèle d’optimisation sur plusieurs périodes, développé avec Python, PuLP et la programmation linéaire en nombres entiers mixtes.
-- **Mood-to-Music** — Projet Python d’analyse de sentiments et de recommandations musicales selon l’humeur, avec TextBlob.
-- **Solveur des N reines** — Implémentation Python du problème des N reines avec retour sur trace récursif.
-- **Sudoku** — Jeu de Sudoku interactif et générateur, implémentés avec retour sur trace récursif.
+- **[Optimisation d’un élevage de pintades](https://github.com/MohamedKhalidKACIMI/guinea-fowl-farm-optimization)** — Modèle d’optimisation sur plusieurs périodes, développé avec Python, PuLP et la programmation linéaire en nombres entiers mixtes.
+- **[Mood-to-Music](https://github.com/MohamedKhalidKACIMI/Mood-to-Music)** — Projet Python d’analyse de sentiments et de recommandations musicales selon l’humeur, avec TextBlob.
+- **[Solveur des N reines](https://github.com/MohamedKhalidKACIMI/N-Queens-Solver)** — Implémentation Python du problème des N reines avec retour sur trace récursif.
+- **[Sudoku](https://github.com/MohamedKhalidKACIMI/SUDOKU)** — Jeu de Sudoku interactif et générateur, implémentés avec retour sur trace récursif.
 
 ### Objectifs actuels
 
