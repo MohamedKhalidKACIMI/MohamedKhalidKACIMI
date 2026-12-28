@@ -17,7 +17,7 @@ Engineering student at **Centrale Méditerranée**, interested in data science, 
 
 ### Selected projects
 
-- **[Mall Customer Segmentation](https://github.com/MohamedKhalidKACIMI/mall-customer-segmentation)** — Exploratory analysis of 200 customer records and K-means comparisons for K=2 to K=10 using annual income and spending score. Includes visual cluster-assignment regions. The final K is still under evaluation. Built with Python, pandas, scikit-learn, and Matplotlib.
+- **[Mall Customer Segmentation](https://github.com/MohamedKhalidKACIMI/mall-customer-segmentation)** — Exploratory analysis of 200 customer records; compared K-means for K=2–10 using annual income and spending score. Selected K=5 for this analysis based on the inertia elbow, highest silhouette (0.555), and lowest Davies–Bouldin index (0.572); Calinski–Harabasz favored K=9. Built with Python, pandas, scikit-learn, and Matplotlib.
 - **[Guinea Fowl Farm Optimization](https://github.com/MohamedKhalidKACIMI/guinea-fowl-farm-optimization)** — A multi-period farm optimization model built with Python, PuLP, and mixed-integer linear programming.
 - **[Mood-to-Music](https://github.com/MohamedKhalidKACIMI/Mood-to-Music)** — A Python project exploring sentiment analysis and mood-based music recommendations with TextBlob.
 - **[N-Queens Solver](https://github.com/MohamedKhalidKACIMI/N-Queens-Solver)** — A Python implementation of the N-Queens problem using recursive backtracking.
@@ -45,7 +45,7 @@ Engineering student at **Centrale Méditerranée**, interested in data science, 
 
 ### Projets sélectionnés
 
-- **[Segmentation de la clientèle d’un centre commercial](https://github.com/MohamedKhalidKACIMI/mall-customer-segmentation)** — Analyse exploratoire de 200 clients et comparaison de modèles K-means pour K=2 à K=10, à partir du revenu annuel et du score de dépense. Le projet comprend une visualisation des zones d’affectation aux groupes. Le choix final de K reste à évaluer. Réalisé avec Python, pandas, scikit-learn et Matplotlib.
+- **[Segmentation de la clientèle d’un centre commercial](https://github.com/MohamedKhalidKACIMI/mall-customer-segmentation)** — Analyse exploratoire de 200 clients; comparaison de K-means pour K=2–10 selon le revenu annuel et le score de dépense. K=5 est retenu pour cette analyse (coude de l’inertie, silhouette maximale de 0,555, Davies–Bouldin minimal de 0,572); Calinski–Harabasz favorise K=9. Réalisé avec Python, pandas, scikit-learn et Matplotlib.
 - **[Optimisation d’un élevage de pintades](https://github.com/MohamedKhalidKACIMI/guinea-fowl-farm-optimization)** — Modèle d’optimisation sur plusieurs périodes, développé avec Python, PuLP et la programmation linéaire en nombres entiers mixtes.
 - **[Mood-to-Music](https://github.com/MohamedKhalidKACIMI/Mood-to-Music)** — Projet Python d’analyse de sentiments et de recommandations musicales selon l’humeur, avec TextBlob.
 - **[Solveur des N reines](https://github.com/MohamedKhalidKACIMI/N-Queens-Solver)** — Implémentation Python du problème des N reines avec retour sur trace récursif.
